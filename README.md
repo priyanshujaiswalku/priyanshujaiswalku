@@ -1,15 +1,15 @@
 <div align="center">
 
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,50:2563EB,100:0891B2&height=200&section=header&text=Priyanshu%20Kumar&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer%20%C2%B7%20MERN%20Stack%20%C2%B7%20India&descAlignY=58&descSize=18&animation=fadeIn"
-  alt="Priyanshu Kumar — Software Developer/ AI Engineer"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,50:2563EB,100:0891B2&height=200&section=header&text=Priyanshu%20Kumar&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer%20%C2%B7%20Building%20AI%20Products%20%C2%B7%20Data%20Engineering&descAlignY=58&descSize=18&animation=fadeIn"
+  alt="Priyanshu Kumar — Software Developer, AI Products, Data Engineering"
   width="100%"
 />
 
 <a href="https://github.com/priyanshujaiswalku">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=FF5F6D&center=true&vCenter=true&width=680&height=60&lines=Software+Developer+from+India;MERN+Stack+%C2%B7+Next.js+%C2%B7+TypeScript;Learning+TensorFlow.js+%C2%B7+Flask;Building+things+that+ship..."
-    alt="Software Developer · MERN Stack · TensorFlow.js · Flask"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=FF5F6D&center=true&vCenter=true&width=680&height=60&lines=Software+Developer+from+India;Building+AI+Products;Data+Engineering+%C2%B7+ETL+%C2%B7+Data+Pipelines;MERN+Stack+%C2%B7+Next.js+%C2%B7+TypeScript;Learning+Python+%C2%B7+Flask;Building+things+that+ship..."
+    alt="Software Developer · AI Products · Data Engineering · MERN Stack"
   />
 </a>
 
@@ -36,12 +36,14 @@
 ## 🧠 About
 
 I'm a software developer from India who learns by building. Most of my work is in the
-**MERN stack**, and I'm now exploring the ML side of the web.
+**MERN stack**, and I'm now focused on **building AI products** and **data engineering**.
 
+- 🤖 **Building AI products** — turning ML and LLMs into real, usable apps
+- 🛠️ **Data engineering** — data pipelines, ETL, and clean, reliable data for analytics and AI
 - 🌱 Currently learning **Python** and **Flask**
 - 🚀 I build full-stack apps end to end and deploy them publicly
 - 💬 Ask me about the **MERN stack**
-- 🤝 Open to collaborating on web apps and anything that mixes web + AI
+- 🤝 Open to collaborating on web apps, AI products, and data projects
 - 🌐 All my projects: [my portfolio](https://my-portfolio-phi-nine-73.vercel.app/)
 
 <div align="center">
@@ -65,6 +67,14 @@ I'm a software developer from India who learns by building. Most of my work is i
 **AI / Data**
 
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,numpy,pandas,mongodb,mysql,postgres&theme=dark" alt="AI and Data" />
+
+**Data Engineering**
+
+<img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark" />
+<img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
+<img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Airflow" />
+<img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" alt="dbt" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
 
 **Tooling & Infra**
 
@@ -121,7 +131,7 @@ I'm a software developer from India who learns by building. Most of my work is i
 
 **One-line description of what it does and why it's useful.**
 
-`TensorFlow.js` `JavaScript`
+`Data Engineering` `Python` `SQL`
 
 [**Explore →**](https://github.com/priyanshujaiswalku/REPO_NAME)
 
@@ -170,7 +180,7 @@ I'm a software developer from India who learns by building. Most of my work is i
 
 ### 💬 Let's build something
 
-Open to collaboration on **web apps**, **MERN projects**, and **AI + web** experiments.
+Open to collaboration on **AI products**, **data engineering**, **MERN projects**, and **web apps**.
 
 <a href="mailto:priyanshujaiswal8108@gmail.com">
   <img src="https://img.shields.io/badge/Reach%20out-priyanshujaiswal8108%40gmail.com-B06AB3?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
