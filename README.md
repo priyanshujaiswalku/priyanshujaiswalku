@@ -2,7 +2,7 @@
 
 <img
   src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,50:2563EB,100:0891B2&height=200&section=header&text=Priyanshu%20Kumar&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer%20%C2%B7%20MERN%20Stack%20%C2%B7%20India&descAlignY=58&descSize=18&animation=fadeIn"
-  alt="Priyanshu Kumar — Software Developer"
+  alt="Priyanshu Kumar — Software Developer/ AI Engineer"
   width="100%"
 />
 
@@ -38,7 +38,7 @@
 I'm a software developer from India who learns by building. Most of my work is in the
 **MERN stack**, and I'm now exploring the ML side of the web.
 
-- 🌱 Currently learning **TensorFlow.js** and **Flask**
+- 🌱 Currently learning **Python** and **Flask**
 - 🚀 I build full-stack apps end to end and deploy them publicly
 - 💬 Ask me about the **MERN stack**
 - 🤝 Open to collaborating on web apps and anything that mixes web + AI
